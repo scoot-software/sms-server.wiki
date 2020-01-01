@@ -1,1 +1,1 @@
-Welcome to the sms-server wiki!
+Welcome to the Scoot Media Streamer wiki!
